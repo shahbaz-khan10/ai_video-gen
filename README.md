@@ -1,3 +1,19 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,55:12B886,100:0F172A&height=190&section=header&text=AI%20VIDEO%20STUDIO&fontSize=34&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="AI VIDEO STUDIO project banner" />
+
+**Local-first AI image and video generation studio**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=900&color=12B886&center=true&vCenter=true&width=720&lines=Local-first%20AI%20image%20and%20video%20generation%20studio;Open-source+project+%7C+Engineering+in+progress" alt="Animated project tagline" />
+
+[Repository](https://github.com/shahbaz-khan10/ai_video-gen) · [Issues](https://github.com/shahbaz-khan10/ai_video-gen/issues)
+
+</div>
+
+> A Next.js and FastAPI application for running open-weight text-to-image and text-to-video workflows on local hardware. Current documented capabilities include text-to-image and text-to-video; image-to-video is not implemented.
+
+---
+
 # AI Video Studio
 
 AI image and video generation studio: a Next.js frontend and a FastAPI backend (Phase 5). **Text to Image** (RealVisXL V5.0 Lightning) and **Text to Video** (Wan2.1 T2V 1.3B with the FastWan2.1 3-step transformer, both Apache-2.0; 2-5 s clips or 15-120 s videos joined from planned scenes) run on local open-weight models on your own GPU; no paid or remote API is used. Image to Video is not implemented yet. There is no auth, database or payment, and project cards are mock data.
